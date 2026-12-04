@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <h1>Tic Tac Toe</h1>
+
+    <div class="mode">
+      <label for="mode">Mode:</label>
+      <select id="mode">
+        <option value="pvp">2 Players</option>
+        <option value="easy">vs Computer (Easy)</option>
+        <option value="hard">vs Computer (Unbeatable)</option>
+        <option value="online">Online (with a friend)</option>
+      </select>
+    </div>
+
+    <div id="online-panel" class="online-panel" hidden>
+      <button id="create-game" class="btn">Create game</button>
+      <div class="join">
+        <input id="join-code" type="text" placeholder="Friend's code" maxlength="6" autocomplete="off" spellcheck="false" />
+        <button id="join-game" class="btn secondary">Join</button>
+      </div>
+      <p id="online-msg" class="online-msg" aria-live="polite"></p>
+    </div>
+
+    <div class="scoreboard">
+      <div class="score x"><span id="label-x">X</span><strong id="score-x">0</strong></div>
+      <div class="score draw"><span>Draws</span><strong id="score-draw">0</strong></div>
+      <div class="score o"><span id="label-o">O</span><strong id="score-o">0</strong></div>
+    </div>
+
+    <p id="status" class="status" aria-live="polite">X's turn</p>
+
+    <div id="board" class="board" role="grid" aria-label="Tic Tac Toe board">
+      <button class="cell" data-index="0" aria-label="Cell 1"></button>
+      <button class="cell" data-index="1" aria-label="Cell 2"></button>
+      <button class="cell" data-index="2" aria-label="Cell 3"></button>
+      <button class="cell" data-index="3" aria-label="Cell 4"></button>
+      <button class="cell" data-index="4" aria-label="Cell 5"></button>
+      <button class="cell" data-index="5" aria-label="Cell 6"></button>
+      <button class="cell" data-index="6" aria-label="Cell 7"></button>
+      <button class="cell" data-index="7" aria-label="Cell 8"></button>
+      <button class="cell" data-index="8" aria-label="Cell 9"></button>
+    </div>
+
+    <div class="controls">
+      <button id="restart" class="btn">New Round</button>
+      <button id="reset" class="btn secondary">Reset Scores</button>
+    </div>
+  </main>
+
+  <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
