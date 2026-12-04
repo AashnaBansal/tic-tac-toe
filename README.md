@@ -2,6 +2,8 @@
 
 A browser-based tic tac toe game with local multiplayer, a computer opponent, and online play with a friend. It is plain HTML, CSS and JavaScript: no build step and no server of your own.
 
+**Play it here:** https://aashnabansal.github.io/tic-tac-toe/
+
 ## Features
 
 - **2 Players**: two people take turns on the same screen.
